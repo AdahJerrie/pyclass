@@ -8,7 +8,7 @@ from pydantic import BaseModel
 from pwdlib import PasswordHash
 
 # Security configuration (move SECRET_KEY to an environment variable in production)
-SECRET_KEY = "replace-with-a-secure-random-hex-string"
+SECRET_KEY = "replace-with-hex-string"
 ALGORITHM = "HS256"
 ACCESS_TOKEN_EXPIRE_MINUTES = 30
 
