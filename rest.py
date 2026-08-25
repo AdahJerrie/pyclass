@@ -9,7 +9,7 @@ from pwdlib import PasswordHash
 
 # Security configuration (move SECRET_KEY to an environment variable in production)
 SECRET_KEY = "replace-with-hex-string"
-ALGORITHM = "HS256"
+ALGORITHM = "algorithm-name"  # e.g., "HS256"
 ACCESS_TOKEN_EXPIRE_MINUTES = 30
 
 app = FastAPI()
