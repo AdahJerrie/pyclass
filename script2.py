@@ -64,3 +64,4 @@ if __name__ == "__main__":
         print(f"The root is: {root}")
     else:
         print("The equation has no real roots.")
+        # all three roots are complex, so we will not calculate them in this program.
