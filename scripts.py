@@ -1,7 +1,7 @@
 tasks = [
     {"name": "Complete Python assignment", "status": "Pending"},
     {"name": "Read course notes", "status": "Done"},
-    {"name": "Practise Python loops", "status": "Pending"},
+    {"name": "Practise Python loops now", "status": "Pending"},
     {"name": "Install Python", "status": "Done"},
     {"name": "Review dictionaries", "status": "Pending"},
 ]
@@ -42,3 +42,4 @@ print(summary, end="")
 
 with open("task_summary.txt", "w", encoding="utf-8") as file:
     file.write(summary)
+# task tracker summary
