@@ -11,7 +11,7 @@ class Item(BaseModel):
 
 # In-memory database for demonstration
 items_db = {
-    1: {"name": "iphone", "price": 999.99, "in_stock": True}
+    1: {"name": "iphone", "price": 1999.9, "in_stock": True}
 }
 
 @app.get("/items")
