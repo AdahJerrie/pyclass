@@ -9,7 +9,7 @@ class Item(BaseModel):
     price: float
     in_stock: bool = True
 
-# In-memory database for demonstration
+# In-memory database for demonstration: could this be how redis operates?
 items_db = {
     1: {"name": "iphone", "price": 1999.9, "in_stock": True}
 }
