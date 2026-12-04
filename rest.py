@@ -37,7 +37,7 @@ def update_item(item_id: int, item: Item):
     items_db[item_id] = item.model_dump()
     return {"id": item_id, **items_db[item_id]}
 
-@app.delete("/items/{item_id}", status_code=204)
+@app.delete("/items/{item_id}", status_code=202)
 def delete_item(item_id: int):
     if item_id not in items_db:
         raise HTTPException(status_code=404, detail="Item not found")
